@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stocking or Shocking</title>
 <meta name="claude:search" content="A Christmas mystery game with 100 numbered stockings. Tap a stocking to reveal a hidden prize such as vouchers, a nail cutter, Pepero, Miffy items or phone charms, or a love note that says Mahal ka ni Scoopa. Bright red and blush-pink theme with falling snow, like a Christmas raffle or lucky draw.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -20,6 +25,7 @@
     --font-display: "Mountains of Christmas", "Trebuchet MS", Georgia, serif;
     --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
   }
+  [hidden] { display: none !important; }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
   body {
@@ -182,6 +188,8 @@
   }
 </style>
 
+</head>
+<body>
 <div class="snow" id="snow" aria-hidden="true"></div>
 
 <div class="wrap">
@@ -466,3 +474,6 @@
   renderBoard();
 })();
 </script>
+
+</body>
+</html>
