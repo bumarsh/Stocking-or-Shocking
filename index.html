@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stocking or Shocking</title>
-<meta name="claude:search" content="A Christmas mystery game with 100 numbered stockings. Tap a stocking to reveal a hidden prize such as vouchers, a nail cutter, Pepero, Miffy items or phone charms, or a love note that says Mahal ka ni Scoopa. Bright red and blush-pink theme with falling snow, like a Christmas raffle or lucky draw.">
+<meta name="claude:search" content="A Christmas mystery game with 100 numbered stockings. Tap a stocking to reveal a hidden prize such as vouchers, a nail cutter, Pepero, Dutch Chocolate, Miffy items or phone charms, or a love note that says Mahal ka ni Scoopa. Bright red and blush-pink theme with falling snow, like a Christmas raffle or lucky draw.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap">
 <style>
@@ -198,10 +198,10 @@
   <header>
     <p class="kicker">Mystery Christmas Stockings</p>
     <h1>Stocking or <span>Shocking</span></h1>
-    <p class="sub">Pumili ng medyas, i-tap, at tingnan kung ano ang nasa loob. May 100 stockings, 20 lang ang may premyo.</p>
+    <p class="sub">Pumili ng medyas, i-tap, at tingnan kung ano ang nasa loob. May 100 stockings, 23 lang ang may premyo.</p>
     <div class="stats" aria-live="polite">
       <div class="stat"><b id="statOpened">0</b> / 100 nabuksan</div>
-      <div class="stat"><b id="statPrizes">0</b> / 20 premyo nahanap</div>
+      <div class="stat"><b id="statPrizes">0</b> / 23 premyo nahanap</div>
     </div>
   </header>
 
@@ -210,7 +210,7 @@
       <h2>Mga premyo</h2>
       <p class="note">Nakatago sa 100 stockings. Ang iba ay may pagmamahal lang.</p>
       <ul id="prizeList"></ul>
-      <p class="love">Ang natitirang 80 stockings ay may mensaheng "Mahal ka ni Scoopa".</p>
+      <p class="love">Ang natitirang 77 stockings ay may mensaheng "Mahal ka ni Scoopa".</p>
       <div class="controls" id="controls">
         <button class="btn" id="newGame" type="button">Bagong laro</button>
       </div>
@@ -241,14 +241,15 @@
     { id: 'v50',   name: 'P50 off voucher',  qty: 5 },
     { id: 'v100',  name: 'P100 off voucher', qty: 3 },
     { id: 'nail',  name: 'Nail cutter',      qty: 3 },
-    { id: 'pep',   name: 'Pepero',           qty: 2 },
+    { id: 'pep',   name: 'Pepero',           qty: 3 },
     { id: 'hk',    name: 'HK Ring Watch',    qty: 2 },
     { id: 'env',   name: 'Miffy Envelope',   qty: 2 },
     { id: 'draw',  name: 'Miffy Drawer',     qty: 1 },
-    { id: 'charm', name: 'Phone charms',     qty: 2 }
+    { id: 'charm', name: 'Phone charms',     qty: 2 },
+    { id: 'dutch', name: 'Dutch Chocolate',  qty: 2 }
   ];
   var TOTAL = 100;
-  var KEY = 'stocking-it-shocking-v1';
+  var KEY = 'stocking-it-shocking-v2';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var STAR = '<svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>';
